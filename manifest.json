@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Spotify → YouTube Playlist Converter",
+  "version": "1.0.0",
+  "description": "Convert playlist Spotify ke YouTube via link share",
+  "permissions": [
+    "identity",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://api.spotify.com/*",
+    "https://accounts.spotify.com/*",
+    "https://www.googleapis.com/*"
+  ],
+  "oauth2": {
+    "client_id": "358093246051-kj42e8nshjg4follr700tdf92n7j59t4.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/youtube.force-ssl"
+    ]
+  },
+  "action": {
+    "default_title": "Spotify → YouTube",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}
